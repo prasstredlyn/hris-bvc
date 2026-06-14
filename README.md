@@ -39,7 +39,7 @@ Dirancang untuk mengotomatisasi **absensi mandiri (selfie + GPS)**, **penjadwala
 
 ## ⚙️ Instalasi Cepat
 
-#### bash
+# bash
 git clone https://github.com/username/absensi-gaji.git
 cd absensi-gaji
 composer install
@@ -59,7 +59,7 @@ Super Admin	super@admin.com	password
 Manajer	manager@company.com	password
 Karyawan A	emp.a@company.com	password
 
-
+```
 📂 Struktur Proyek (Ringkas)
 absensi-gaji/
 ├── app/
@@ -80,15 +80,15 @@ absensi-gaji/
 │   └── storage/            # Folder publik selfie
 └── ...
 
-
-🛡️ Hak Cipta & Kredit
+```
+#######🛡️ Hak Cipta & Kredit
 © 2026 VITA FASHION STORE — Seluruh kode dan aset digital adalah milik perusahaan.
 Dikembangkan secara profesional oleh s y n s y n g a t e s — System Architect & Fullstack Developer.
 
 Hak cipta dilindungi undang‑undang.
 Dilarang memperbanyak, mendistribusikan, atau menggunakan kode ini tanpa izin tertulis dari pemilik.
 
-🤝 Kontributor
+######🤝 Kontributor
 Nama	Peran	GitHub
 @prasstredlyn	System Architect & Developer	synsyngates99
 📫 Dukungan & Pengembangan
