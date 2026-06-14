@@ -39,7 +39,7 @@ Dirancang untuk mengotomatisasi **absensi mandiri (selfie + GPS)**, **penjadwala
 
 ## ⚙️ Instalasi Cepat
 
-```bash
+#### bash
 git clone https://github.com/username/absensi-gaji.git
 cd absensi-gaji
 composer install
